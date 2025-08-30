@@ -1,0 +1,15 @@
+# Default ignored files
+/shelf/
+/workspace.xml
+
+# IntelliJ IDEA
+.idea/
+*.iml
+
+# Compiled classes
+*.class
+out/
+build/
+
+# Task data file
+tasks.ser
