@@ -1,7 +1,7 @@
 import java.io.*;
 import java.util.*;
 
-public class TodoApp {
+public class Enrollment {
       private static final String File = "tasks.ser";
       private static List<Task> tasks = new ArrayList<>();
 
